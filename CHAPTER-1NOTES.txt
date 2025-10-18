@@ -1,0 +1,27 @@
+
+
+                                                                       PYTHON
+
+Python is one of the easiest high lvl programming language which is portable too working on linux/windows/macs.
+
+Chp=1
+
+ON VS CODE or anything the extension of python is always .py
+
+MODULES:Modules refers to any files containing some code written by somebody else which we can simply install and import into our editor(vs code).
+PIP: pip install (module name) write this in the terminal to install the respective module.
+
+2 TYPES OF MODULES:
+Built-in modules(pre-installed in python)
+external modules(from other source)
+
+WE CAN ALSO WE PYTHON AS CALCULTOR
+go to terminal and type python
+then do the calculations, basically, typing python on terminal opens REPL (READ EVALUATE PRINT LOOP) it reads the input and evaluates(process) and print the output and
+again goes on the loop.ALSO WE CAN TYPE THE CORRECT PYTHON CODES ON REPL AND IT WILL EXECUTE
+
+COMMENT (like web development same) press ctrl+/ or just # and for manual multiline comment type """
+
+ALSO since we cannot print multilines WE use print and instead of " only we use ''' i.e print (''' multilines ''')
+
+AND ALSO NOTE FOR  PRINT if we write print (" ") it will print the exact but if we donot write "" it will calculate.
